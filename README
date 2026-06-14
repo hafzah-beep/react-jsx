@@ -1,0 +1,205 @@
+# React JSX 
+
+## Nama Mahasiswa
+
+**Nama:** [Hfizatun Hasanah]
+
+---
+
+## Deskripsi Proyek
+
+React JSX Lab merupakan latihan praktikum yang bertujuan untuk mempelajari dasar-dasar pengembangan aplikasi menggunakan React dan JSX. Pada praktikum ini dibuat beberapa komponen React sederhana yang menampilkan data statis maupun dinamis menggunakan sintaks JSX.
+
+Melalui proyek ini, mahasiswa dapat memahami cara membuat functional component, menampilkan data menggunakan JSX, melakukan rendering komponen ke DOM, menggunakan fungsi `map()` untuk menampilkan daftar data, serta menerapkan konsep component composition dengan membuat komponen yang dapat digunakan kembali.
+
+---
+
+## Tujuan Praktikum
+
+1. Memahami konsep Functional Component pada React.
+2. Memahami penggunaan JSX dalam React.
+3. Mempelajari cara merender komponen ke DOM.
+4. Menampilkan data dinamis menggunakan JavaScript Expression dalam JSX.
+5. Menampilkan daftar data menggunakan fungsi `map()`.
+6. Menerapkan konsep reusable component.
+7. Memahami proses transpile JSX menggunakan Babel.
+
+---
+
+## Teknologi yang Digunakan
+
+* Node.js
+* React
+* ReactDOM
+* Babel
+* JavaScript
+* HTML
+* CSS
+
+---
+
+## Struktur Proyek
+
+```text
+react-jsx-lab/
+│
+├── node_modules/
+├── public/
+│   └── index.html
+│
+├── src/
+│   ├── App.js
+│   ├── Item.js
+│   └── index.js
+│
+├── dist/
+├── .babelrc
+├── package.json
+├── package-lock.json
+└── README.md
+```
+
+## Langkah Instalasi
+
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/username/react-jsx-lab.git
+```
+
+### 2. Masuk ke Folder Proyek
+
+```bash
+cd react-jsx-lab
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Build Project
+
+```bash
+npm run build
+```
+
+---
+
+## Fitur yang Diimplementasikan
+
+### 1. Functional Component
+
+Membuat komponen utama bernama App menggunakan JavaScript Function.
+
+### 2. JSX Syntax
+
+Menggunakan JSX untuk menampilkan elemen HTML di dalam file JavaScript.
+
+### 3. Rendering Component
+
+Menghubungkan komponen React ke halaman HTML menggunakan ReactDOM.
+
+### 4. Dynamic Data
+
+Menampilkan data dinamis menggunakan variabel JavaScript.
+
+Contoh:
+
+```javascript
+const name = "John Doe";
+```
+
+Output:
+
+```text
+Hello, John Doe!
+```
+
+### 5. List Rendering
+
+Menampilkan daftar item menggunakan fungsi `map()`.
+
+Contoh data:
+
+```javascript
+const items = [
+  "Item 1",
+  "Item 2",
+  "Item 3"
+];
+```
+
+### 6. Reusable Component
+
+Membuat komponen Item yang digunakan berulang kali untuk menampilkan setiap item pada daftar.
+
+---
+
+## Hasil Program
+
+Program akan menampilkan:
+
+```text
+Hello, John Doe!
+
+Welcome to React with JSX.
+
+My Items:
+- Item 1
+- Item 2
+- Item 3
+```
+
+---
+
+## Penjelasan File
+
+### App.js
+
+Berfungsi sebagai komponen utama aplikasi yang menampilkan data dinamis dan daftar item.
+
+### Item.js
+
+Komponen reusable yang digunakan untuk menampilkan satu item daftar.
+
+### index.js
+
+File entry point yang bertugas melakukan rendering komponen App ke DOM.
+
+### index.html
+
+Halaman HTML utama yang menjadi tempat aplikasi React ditampilkan.
+
+### .babelrc
+
+Konfigurasi Babel yang digunakan untuk mentranspilasi JSX menjadi JavaScript standar.
+
+---
+
+## Kendala yang Dihadapi
+
+Selama pengerjaan praktikum terdapat beberapa kendala, antara lain:
+
+1. Konfigurasi Babel yang harus sesuai agar JSX dapat ditranspilasi dengan benar.
+2. Kesalahan penulisan sintaks JSX yang menyebabkan error saat build.
+3. Pemahaman penggunaan ReactDOM untuk merender komponen ke DOM.
+4. Penggunaan atribut `key` pada list rendering yang harus unik untuk setiap item.
+
+Kendala tersebut dapat diatasi dengan memeriksa dokumentasi React dan Babel serta melakukan debugging pada kode yang mengalami error.
+
+---
+
+## Kesimpulan
+
+Praktikum React JSX Lab berhasil diselesaikan dengan baik. Melalui praktikum ini diperoleh pemahaman mengenai penggunaan JSX dalam React, pembuatan functional component, rendering komponen ke DOM, penggunaan data dinamis, pembuatan daftar menggunakan fungsi `map()`, dan penerapan reusable component. Pengetahuan ini menjadi dasar penting dalam pengembangan aplikasi React yang lebih kompleks.
+
+---
+
+## Author
+
+Nama : [Isi Nama Anda]
+NIM : [Isi NIM Anda]
+Program Studi : [Isi Program Studi Anda]
+Universitas : STMIK Kaputama Binjai
